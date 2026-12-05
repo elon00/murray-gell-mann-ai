@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms murray_gell_mann_ai_curve_price_nonzero
+#print axioms murray_gell_mann_ai_unauthorized_disburse_rejected
+#print axioms murray_gell_mann_ai_over_reserve_disburse_rejected
+#print axioms murray_gell_mann_ai_disburse_conserves_reserve
+end LeanVerify
