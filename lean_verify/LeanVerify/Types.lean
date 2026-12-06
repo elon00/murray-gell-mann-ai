@@ -1,12 +1,6 @@
+-- Grounded in murray-gell-mann-ai (sources/launchpad_token.move, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=MANN)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def murray_gell_mann_aiInitialPrice : Nat := 100000
+def murray_gell_mann_aiSlope : Nat := 10
+def murray_gell_mann_aiDecimals : Nat := 9
 end LeanVerify
